@@ -185,5 +185,5 @@ class InstagramBot:
 
 
 # Entre com o usuário e senha aqui
-jhonatanBot = InstagramBot("overturecervejaria", "Brutal@123")
+jhonatanBot = InstagramBot("username", "password")
 jhonatanBot.login()
